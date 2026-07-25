@@ -18,7 +18,7 @@
 ## ⚡ Live Demo & Access
 The source code for the core engine is private (proprietary), but you can test the live tool or request access to the API.
 
-**Try the Live Tool:** https://zillow-scraper.farhan.live/
+**Try the Live Tool:**  https://zillow-scraper-farhan.vercel.app
 *(Note: Public access is rate-limited. Contact me for an API key for bulk scraping.)*
 
 ## 📩 Services & Contact
